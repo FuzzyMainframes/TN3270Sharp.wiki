@@ -16,7 +16,7 @@ Inspired by [racingmars/go3270](https://github.com/racingmars/go3270), the great
 Following the initial working prototype, other members of the community have contributed to the project.
 
 # Future Direction
-Ultimately, this will evolve into stable release and packaged up as a NuGet package to simplify it being incorporated into a project.  However, there are some enhancements and clean-up needed before it will be deemed read for packaging.
+Ultimately, this will evolve into stable release and packaged up as a NuGet package to simplify it being incorporated into a project.  However, there are some enhancements and clean-up needed before it will be deemed ready for packaging.
 * Source code needs to be thoroughly documented so that we can automate some developer documentation
 * More examples and tutorials for use
 * Higher-level abstraction to simplify use.
